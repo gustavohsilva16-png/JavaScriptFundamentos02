@@ -20,3 +20,10 @@ console.log(numero % 5); //Operador Modulo
 //=== Estritamente
 //!= Diferente
 //!== Estritamente Diferente
+
+console.log(25 > 35);//False
+console.log(25 > 10); //True
+console.log(25 < 10); //False
+
+console.log(50 == "50");
+console.log(50 === "50");
